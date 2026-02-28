@@ -1,0 +1,116 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* --- GRID DE EVENTOS --- */
+.grid-container {
+    display: grid;
+    /* Crea columnas automáticas de mínimo 300px */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- CARD CON FLEXBOX --- */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column; /* Contenido uno debajo de otro */
+    justify-content: space-between; /* Empuja el botón al final */
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: #e1e8ed;
+    margin-bottom: 10px;
+}
+
+.info-cupos {
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+/* --- BOTONES Y ESTADOS --- */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-active {
+    background-color: #27ae60;
+    color: white;
+}
+
+.btn-active:hover {
+    background-color: #219150;
+}
+
+.btn-disabled {
+    background-color: #bdc3c7;
+    color: #7f8c8d;
+    cursor: not-allowed;
+}
+
+/* Manejo de Errores Visuales (RNF) */
+.error-msg {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.filtros {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.filtros button {
+    margin: 0 5px;
+    background: #34495e;
+    color: white;
+    padding: 8px 15px;
+}

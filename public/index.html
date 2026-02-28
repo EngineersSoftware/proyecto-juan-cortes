@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventMaster | Gestión Profesional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>EventMaster</h1>
+        <p>Agencia de Eventos - Juan Pablo</p>
+    </header>
+
+    <main>
+        <section class="filtros">
+            <span>Filtrar por tipo:</span>
+            <button onclick="renderizar('Taller')">Talleres</button>
+            <button onclick="renderizar('Conferencia')">Conferencias</button>
+            <button onclick="renderizar('Networking')">Networking</button>
+            <button onclick="renderizar()">Todos</button>
+        </section>
+
+        <div id="eventos-container" class="grid-container">
+            <p class="cargando">Cargando eventos...</p>
+        </div>
+    </main>
+
+    <script src="script.js" type="module"></script>
+</body>
+</html>
